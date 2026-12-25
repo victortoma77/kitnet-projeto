@@ -53,7 +53,7 @@
     "prettier": "^3.10.3",
     "shiki": "^4.8.2",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@types/react-dom": "19.3.0"
